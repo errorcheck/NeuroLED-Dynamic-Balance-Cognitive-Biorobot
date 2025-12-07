@@ -1,7 +1,7 @@
 # NeuroLED-Dynamic-Balance-Cognitive-Biorobot
 This project is an educational low-cost biorobot inspired by Piaget’s cognitive adaptation theory, built with Arduino, a joystick and an RGB LED. It translates stimulus and adaptation into real-time bio-visual feedback, making abstract cognitive concepts tangible.
-🧠 Piaget Mode Biorobot – Stimulus, Adaptation & Homeostasis
-Arduino Educational Biorobot with Joystick and RGB Neuro-Feedback
+🧠 Piaget Mode Biorobot – Stimulus, Adaptation & Homeostasis.
+Arduino Educational Biorobot with Joystick and RGB Neuro-Feedback.
 This project is an educational low-cost biorobot inspired by Piaget’s cognitive adaptation theory, built with Arduino, a joystick and an RGB LED. It translates stimulus and adaptation into real-time bio-visual feedback, making abstract cognitive concepts tangible.
 ## 🎥 Live Demo (YouTube Short)
 Watch a short live demo of the **NeuroLED Dynamic Balance – Piaget Mode Biorobot** in action:
